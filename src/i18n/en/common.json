@@ -1,0 +1,15 @@
+{
+  "INVALID_SORT_FIELD": "Valid fields to sort: '[{validFields}]'",
+  "INVALID_SORT_ORDER": "You can order by '[asc or desc]' ",
+  "NOT_VALID_CONFIG": "Invalid configuration",
+  "INVALID_ENTITY_TYPE": "Entity type is invalid Allowed: {entity}",
+  "INVALID_ENUM_ARRAY": "Each value must be one of: {args.validTypes}",
+  "ORDER_NOT_FOUND": "Purchase Order not found",
+  "ENTRY_NOT_FOUND": "Inventory entry not found",
+  "PO_COMPLETED": "Purchase Order is already completed",
+  "NOT_WAREHOUSE_ALLOWED": "You do not have permission to make modifications to this warehouse",
+  "CREATE": "created",
+  "UPDATE": "updated",
+  "DELETE": "deleted",
+  "DEACTIVATE": "deactivated"
+}

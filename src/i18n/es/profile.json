@@ -1,0 +1,22 @@
+{
+  "PASSWORD_WEAK": "La contraseña debe tener al menos 3 letras (una mayúscula), 3 números y 1 carácter especial",
+  "PASSWORD_STRING": "La contraseña debe ser una cadena de texto válida",
+  "USERNAME_LONGER": "El nombre de usuario debe tener al menos {constraints.0} caracteres",
+  "USERNAME_STRING": "El nombre de usuario debe ser uba cadena de texto válida",
+  "EMAIL": "El correo electrónico no es válido",
+  "ROLE": "el role es requerido",
+  "STATUS": "El estado debe ser uno de los siguientes valores: ACTIVE, INACTIVE, SUSPENDED",
+  "PROFILE_REQUIRED": "El perfil es requerido",
+  "PROFILE_EMPTY": "El perfil no puede estar vacío",
+  "NAME_STRING": "El nombre debe ser una cadena de texto.",
+  "NAME_SHORT": "El nombre es muy corto. Mínimo {constraints.0} caracteres.",
+  "NAME_LONG": "El nombre debe tener entre 3 y máximo {constraints.0} caracteres.",
+  "LAST_NAME_STRING": "El apellido debe ser una cadena de texto.",
+  "LAST_NAME_SHORT": "El apellido es muy corto. Mínimo {constraints.0} caracteres.",
+  "LAST_NAME_LONG": "El apellido es muy largo. Máximo {constraints.0} caracteres.",
+  "PHONE_STRING": "El teléfono debe ser una cadena de texto.",
+  "PHONE_SHORT": "El teléfono debe tener al menos {constraints.0} dígitos.",
+  "ADDRESS_STRING": "La dirección debe ser una cadena de texto.",
+  "ADDRESS_LONG": "La dirección es muy larga. Máximo {constraints.0} caracteres.",
+  "AVATAR_STRING": "El avatar debe ser una cadena de texto (URL o nombre de archivo)."
+}
